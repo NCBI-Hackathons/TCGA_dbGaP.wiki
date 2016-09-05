@@ -1,4 +1,4 @@
-Welcome to the TCGA_dbGaP wiki!
+# TCGA to dbGaP 
 
 The goal extending TCGA queries to automatically find additional genomic data from dbGaP.
 
