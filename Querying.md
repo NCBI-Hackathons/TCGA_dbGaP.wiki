@@ -32,4 +32,4 @@ To search by the type of data such as miRNA-seq, you can use:
 
 Various combinations of disease and data type can be queried. If you are interested in breast and stomach cancer miRNA-seq studies, you can search:
 
-`python fetch_dbGaP_with_TCGA.py term -d "Breast Invasive Carcinoma,Stomach Adenocarcinoma" -n miRNA-Seq`
+`python fetch_dbGaP_with_TCGA.py term -d "Breast Invasive Carcinoma","Stomach Adenocarcinoma" -n miRNA-Seq`
